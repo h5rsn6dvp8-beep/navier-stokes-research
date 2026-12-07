@@ -1,10 +1,10 @@
 # Operator Degeneration, Phase-Lag Instabilities, and Multiscale Affine-Wave Intensification in High-Reynolds 2D Incompressible Flows
 
 ![Views](https://komarev.com/ghpvc/?username=h5rsn6dvp8-beep-navier-stokes-research&label=Paper%20Views&color=0e75b6&style=flat-square)
-[![Paper](https://img.shields.io/badge/Format-13--Page%20PDF-red.svg?style=flat-square)](https://drive.google.com/file/d/114yd5zFzzYzF4Rx9zmftWaUReDKnbaxQ/view?usp=sharing)
+[![Paper](https://img.shields.io/badge/Format-13--Page%20PDF-red.svg?style=flat-square)](./navier_stokes.pdf)
 [![Workstation](https://img.shields.io/badge/Workstation-NAVIERMATH%20v4.0-purple.svg?style=flat-square)](#)
 
-> **📱 Mobile & In-App Browser Users:** GitHub's mobile preview only displays the first page of PDF files. To read all 13 pages smoothly in full screen without downloading issues, **[tap here to open the complete PDF](https://drive.google.com/file/d/114yd5zFzzYzF4Rx9zmftWaUReDKnbaxQ/view?usp=sharing)**.
+> **📱 Mobile & In-App Browser Users:** GitHub's mobile preview only displays the first page of PDF files. To read all 13 pages smoothly in full screen without downloading issues, **[tap here to open the complete PDF](./navier_stokes.pdf)**.
 
 **Author:** Muhammed Sefa Süt  
 **Field:** Partial Differential Equations (PDEs), Computational Fluid Dynamics (CFD), Scientific Machine Learning (SciML)  
