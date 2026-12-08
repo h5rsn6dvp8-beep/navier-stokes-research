@@ -1,5 +1,5 @@
 # NAVIERMATH v4.0 — Finite-Reynolds Wave Packets in 2D Cavity Flow & FNO Extrapolation Limits
-
+📄 **[Read Full Paper (PDF on Google Drive)](https://drive.google.com/file/d/1MIVoh1izzIzQdOf3aSn_47gsZZN_T5PD/view?usp=sharing)**
 Code and reproducible numerical experiments accompanying the independent research paper:
 
 > **Finite-Reynolds Wave Packets in Strain Carriers of Two-Dimensional Cavity Flow and Extrapolation Limits of a Fourier Neural Operator**  
